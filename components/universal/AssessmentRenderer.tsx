@@ -394,14 +394,55 @@ export function AssessmentRenderer({ questions, mode, onComplete, timerSeconds, 
         );
       case 'word_problem': {
         const mcQuestion = [currentQuestion.story, currentQuestion.question].filter(Boolean).join('\n');
-        const mcChoices = currentQuestion.choices || [];
-        const mcCorrectIndex = mcChoices.indexOf(currentQuestion.correct_answer);
+        const mcChoices = currentQuestion.options || currentQuestion.choices || [];
+        const correctAnswer = currentQuestion.correct_answer || currentQuestion.correctAnswer || currentQuestion.correct_word;
+
+        if (mcChoices.length >= 2) {
+          let mcCorrectIndex = currentQuestion.correct_index;
+          if (mcCorrectIndex === undefined || mcCorrectIndex === -1) {
+            mcCorrectIndex = mcChoices.indexOf(correctAnswer);
+          }
+          return (
+            <MultipleChoiceRenderer
+              key={`wp-${currentIndex}`}
+              question={mcQuestion}
+              options={mcChoices}
+              correctIndex={mcCorrectIndex}
+              onAnswer={handleAnswer}
+              disabled={hasAnswered}
+              imageUrl={currentQuestion.imageUrl || currentQuestion.image_url || currentQuestion.metadata_json?.image_url}
+              hint={currentQuestion.hint || currentQuestion.metadata_json?.hint}
+            />
+          );
+        }
+
+        // Fallback for word_problem without predefined choices: render interactive input if correctAnswer is present
+        if (correctAnswer) {
+          let qText = mcQuestion || "";
+          qText = qText.replace(/\[\[(.*?)\]\]/g, '___');
+          const placeholderRegex = /▢|___|__/g;
+          let textSegments = qText.split(placeholderRegex);
+          if (textSegments.length === 1) {
+            textSegments = [qText + ' ', ''];
+          }
+          return (
+            <InlineFillBlankRenderer
+              key={`wp-input-${currentIndex}`}
+              instruction={currentQuestion.instruction || "Đọc bài toán và điền đáp số vào ô trống:"}
+              textSegments={textSegments}
+              correctAnswers={[String(correctAnswer)]}
+              onAnswer={handleAnswer}
+              disabled={hasAnswered}
+            />
+          );
+        }
+
         return (
           <MultipleChoiceRenderer
-            key={`wp-${currentIndex}`}
+            key={`wp-fallback-${currentIndex}`}
             question={mcQuestion}
-            options={mcChoices}
-            correctIndex={mcCorrectIndex}
+            options={["Đã hiểu lời giải và hoàn thành"]}
+            correctIndex={0}
             onAnswer={handleAnswer}
             disabled={hasAnswered}
           />

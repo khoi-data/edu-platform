@@ -223,8 +223,21 @@
           "difficulty": 1.3,
           "metadata_json": {
             "question": "Gia đình An có 8 người. Sau bữa cơm, mỗi người ăn 3 miếng cam. Hỏi cả nhà ăn hết bao nhiêu miếng cam?",
-            "correct_answer": "24",
-            "explanation": "3 × 8 = 24 (miếng)."
+            "options": [
+              "24 miếng cam",
+              "11 miếng cam",
+              "18 miếng cam",
+              "21 miếng cam"
+            ],
+            "choices": [
+              "24 miếng cam",
+              "11 miếng cam",
+              "18 miếng cam",
+              "21 miếng cam"
+            ],
+            "correct_index": 0,
+            "correct_answer": "24 miếng cam",
+            "explanation": "Cả nhà ăn hết số miếng cam là: 3 × 8 = 24 (miếng cam). Đáp số: 24 miếng cam."
           }
         },
         {
@@ -232,8 +245,21 @@
           "difficulty": 1.3,
           "metadata_json": {
             "question": "An lấy 6 quả cam và cắt thành các miếng nhỏ để đủ 24 miếng cho cả nhà. Hỏi An nên cắt mỗi quả cam thành mấy miếng?",
-            "correct_answer": "4",
-            "explanation": "24 : 6 = 4 (miếng)."
+            "options": [
+              "4 miếng",
+              "3 miếng",
+              "5 miếng",
+              "6 miếng"
+            ],
+            "choices": [
+              "4 miếng",
+              "3 miếng",
+              "5 miếng",
+              "6 miếng"
+            ],
+            "correct_index": 0,
+            "correct_answer": "4 miếng",
+            "explanation": "An nên cắt mỗi quả cam thành số miếng là: 24 : 6 = 4 (miếng). Đáp số: 4 miếng."
           }
         }
       ]
@@ -448,8 +474,21 @@
           "difficulty": 1.3,
           "metadata_json": {
             "question": "Gia đình An có 6 người. Sau bữa cơm, mỗi người ăn 4 miếng cam. Hỏi cả nhà ăn hết bao nhiêu miếng cam?",
-            "correct_answer": "24",
-            "explanation": "4 × 6 = 24 (miếng)."
+            "options": [
+              "24 miếng cam",
+              "10 miếng cam",
+              "18 miếng cam",
+              "20 miếng cam"
+            ],
+            "choices": [
+              "24 miếng cam",
+              "10 miếng cam",
+              "18 miếng cam",
+              "20 miếng cam"
+            ],
+            "correct_index": 0,
+            "correct_answer": "24 miếng cam",
+            "explanation": "Cả nhà ăn hết số miếng cam là: 4 × 6 = 24 (miếng cam). Đáp số: 24 miếng cam."
           }
         },
         {
@@ -457,8 +496,21 @@
           "difficulty": 1.3,
           "metadata_json": {
             "question": "An lấy 8 quả cam và cắt thành các miếng nhỏ để đủ 24 miếng cho cả nhà. Hỏi An nên cắt mỗi quả cam thành mấy miếng?",
-            "correct_answer": "3",
-            "explanation": "24 : 8 = 3 (miếng)."
+            "options": [
+              "3 miếng",
+              "4 miếng",
+              "2 miếng",
+              "6 miếng"
+            ],
+            "choices": [
+              "3 miếng",
+              "4 miếng",
+              "2 miếng",
+              "6 miếng"
+            ],
+            "correct_index": 0,
+            "correct_answer": "3 miếng",
+            "explanation": "An nên cắt mỗi quả cam thành số miếng là: 24 : 8 = 3 (miếng). Đáp số: 3 miếng."
           }
         }
       ]
@@ -673,8 +725,21 @@
           "difficulty": 1.3,
           "metadata_json": {
             "question": "Gia đình An có 7 người. Sau bữa cơm, mỗi người ăn 3 miếng cam. Hỏi cả nhà ăn hết bao nhiêu miếng cam?",
-            "correct_answer": "21",
-            "explanation": "3 × 7 = 21 (miếng)."
+            "options": [
+              "21 miếng cam",
+              "10 miếng cam",
+              "18 miếng cam",
+              "24 miếng cam"
+            ],
+            "choices": [
+              "21 miếng cam",
+              "10 miếng cam",
+              "18 miếng cam",
+              "24 miếng cam"
+            ],
+            "correct_index": 0,
+            "correct_answer": "21 miếng cam",
+            "explanation": "Cả nhà ăn hết số miếng cam là: 3 × 7 = 21 (miếng cam). Đáp số: 21 miếng cam."
           }
         },
         {
@@ -682,8 +747,21 @@
           "difficulty": 1.3,
           "metadata_json": {
             "question": "An lấy 7 quả cam và cắt thành các miếng nhỏ để đủ 21 miếng cho cả nhà. Hỏi An nên cắt mỗi quả cam thành mấy miếng?",
-            "correct_answer": "3",
-            "explanation": "21 : 7 = 3 (miếng)."
+            "options": [
+              "3 miếng",
+              "4 miếng",
+              "2 miếng",
+              "5 miếng"
+            ],
+            "choices": [
+              "3 miếng",
+              "4 miếng",
+              "2 miếng",
+              "5 miếng"
+            ],
+            "correct_index": 0,
+            "correct_answer": "3 miếng",
+            "explanation": "An nên cắt mỗi quả cam thành số miếng là: 21 : 7 = 3 (miếng). Đáp số: 3 miếng."
           }
         }
       ]
